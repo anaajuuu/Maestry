@@ -1,0 +1,119 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #01ffdd;
+    padding: 10px 20px;
+}
+h1 {
+    position: relative;
+    left: 100px;
+}
+a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+}
+
+.produto-flex {
+    display: flex;
+    justify-content: space-around;
+    margin: 10vh;
+}.pimg {
+    width: 400px;
+    height: auto;
+    border-radius: 10px;
+    border: #ccc 1px solid;
+}
+.descricao {
+    color: gray;
+}
+.info-produto {
+    width: 50%;
+}
+#variacao {
+    margin-left: 10px;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+.botao-comprar {
+    background-color: #01ffdd;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+.relacionados {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 5vh 10vh;
+}
+.relacionados-card {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+.img-prod-mini {
+    width: 300px;
+    height: 300px;
+    border-radius: 10px;
+    border: #ccc 1px solid;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #01ffdd;
+    color: white;
+}
+.sobre-container {
+    margin: 10vh;
+}
+.historia {
+    text-align: center;
+}
+.contato-flex {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 5vh;
+}
+.info {
+    background-color: #ccc;
+    padding: 20px;
+    border-radius: 20px;
+    border: solid #999 1px;
+}
+.text-center {
+    text-align: center;
+}
+.mapaimg {
+    width: 500px;
+    height: auto;
+    border-radius: 10px;
+    border: #ccc 1px solid;
+}
+.card-equipe {
+    text-align: center;
+    margin: 0 20px;
+}
+.cards-equipe {
+    display: flex;
+    justify-content: center;
+    margin-top: 5vh;
+}
+.img-equipe {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: #ccc 1px solid;
+}

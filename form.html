@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <title>Maestry</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" type="text/css" href="formulario.css" />
+  </head>
+
+  <body>
+    <header>
+      <div></div>
+      <h1>Maestry</h1>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="form.html">Formulario</a>
+        <a href="produto.html">Produtos</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+    </header>
+
+    <div class="container">
+      <div class="Infc">
+        <h2>Informações do Cliente</h2>
+        <form>
+          <p>Nome</p>
+          <input type="text" name="nome" />
+          <p>E-mail</p>
+          <input type="email" name="email" />
+          <p>Telefone</p>
+          <input type="tel" name="telefone" />
+          <p>Endereço</p>
+          <input type="text" name="endereço" />
+        </form>
+      </div>
+
+      <div class="Infc">
+        <h2>Informações do pedido</h2>
+
+        <p>Categoria</p>
+
+        <label><input type="radio" name="joia" value="Colares" />Colares</label>
+        <label
+          ><input type="radio" name="joia" value="Pulseiras" />Pulseiras</label
+        >
+        <label><input type="radio" name="joia" value="Brincos" />Brincos</label>
+        <label><input type="radio" name="joia" value="Anéis" />Anéis</label>
+        <label
+          ><input type="radio" name="joia" value="Relógios" />Relógios</label
+        >
+        <label
+          ><input type="radio" name="joia" value="Alianças" />Alianças</label
+        >
+        <br />
+        <p>Quantidade</p>
+        <input type="number" name="quantidade" />
+        <br />
+        <p>Data de Retirada</p>
+        <input type="date" name="data" />
+        <br />
+      </div>
+      <div class="preferencia">
+        <h2>Preferências e Escolhas</h2>
+
+        <!-- Tamanho (escolha única com radio buttons) -->
+        <div>
+          <p>Selecione o Tamanho</p>
+          <label><input type="radio" name="tamanho" value="12" /> 12</label>
+          <label><input type="radio" name="tamanho" value="14" /> 14</label>
+          <label><input type="radio" name="tamanho" value="15" /> 15</label>
+          <label><input type="radio" name="tamanho" value="16" /> 16</label>
+          <label><input type="radio" name="tamanho" value="17" /> 17</label>
+          <label><input type="radio" name="tamanho" value="18" /> 18</label>
+        </div>
+
+        <!-- Materiais (checkboxes: o cliente pode escolher mais de um) -->
+        <div>
+          <p>Materiais Preferidos</p>
+          <label
+            ><input type="checkbox" name="materiais[]" value="Ouro" />
+            Ouro</label
+          ><br />
+          <label
+            ><input type="checkbox" name="materiais[]" value="Prata" />
+            Prata</label
+          ><br />
+          <label
+            ><input type="checkbox" name="materiais[]" value="Aço Inoxidável" />
+            Aço Inoxidável</label
+          ><br />
+          <label
+            ><input type="checkbox" name="materiais[]" value="Cobre" />
+            Cobre</label
+          ><br />
+        </div>
+
+        <!-- Pedras opcionais -->
+        <div>
+          <p>Pedras Decorativas</p>
+          <label
+            ><input type="checkbox" name="pedras[]" value="Diamante" />
+            Diamante</label
+          ><br />
+          <label
+            ><input type="checkbox" name="pedras[]" value="Esmeralda" />
+            Esmeralda</label
+          ><br />
+          <label
+            ><input type="checkbox" name="pedras[]" value="Safira" />
+            Safira</label
+          ><br />
+          <label
+            ><input type="checkbox" name="pedras[]" value="Rubi" /> Rubi</label
+          ><br />
+        </div>
+
+        <!-- Embalagem -->
+        <div>
+          <p>Deseja embalagem para presente?</p>
+          <label><input type="radio" name="embalagem" value="sim" /> Sim</label>
+          <label><input type="radio" name="embalagem" value="não" /> Não</label>
+        </div>
+
+        <div class="obs">
+          <p>Observações</p>
+          <textarea name="observações" id=""></textarea>
+        </div>
+
+        <div class="sla">
+          <button>Enviar</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="rodape">
+      <footer>
+        <p>© 2025 Maestry Joalheria - Desenvolvido por Ana Julia Santiago</p>
+      </footer>
+    </div>
+  </body>
+</html>
